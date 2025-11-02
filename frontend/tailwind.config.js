@@ -7,8 +7,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        cream: '#F5F5DC',
+        cream: '#F0EAD2',
         sage: '#87AE73',
+      },
+      fontFamily: {
+        sans: ['Open Sans', 'Freight Sans', 'sans-serif'],
       },
     },
   },
